@@ -42,7 +42,7 @@ Relying on an LLM prompt or an application-level `WHERE` clause to enforce that 
 
 ## Governance & Compliance Mapping
 
-This repository includes an [`ARCHITECTURE_DECISIONS.md`](./ARCHITECTURE_DECISIONS.md) (ADR) mapping technical trade-offs directly to:
+This repository includes an [`ARCHITECTURE_DECISIONS.md`](./docs/ARCHITECTURE_DECISIONS.md) (ADR) mapping technical trade-offs directly to:
 - **ISO/IEC 42001 (AI Management System):** Traceability via append-only retrieval logs, documented risk controls, and continuous automated evaluation.
 - **UK Data (Use and Access) Act 2025:** Safeguards for automated decision-making, including documented **human-in-the-loop (HITL)** escalation for high-impact HR workflows.
 
