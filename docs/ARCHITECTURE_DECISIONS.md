@@ -3,7 +3,7 @@
 ## System Overview
 `governed-rag-mcp` is a permission-aware Retrieval-Augmented Generation (RAG) service that enforces fine-grained access control inside PostgreSQL (`pgvector` + Row-Level Security) before any retrieved context reaches an LLM or MCP client.
 
----
+
 
 ## Key Architecture Decisions
 
